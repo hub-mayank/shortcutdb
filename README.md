@@ -13,6 +13,8 @@ No code needed to contribute. If you know an app's shortcuts, you can add them i
 3. **We validate it** — `npm test` checks every file: required fields, a real source, no duplicate keys inside an app.
 4. **The index updates** — `npm run index` rebuilds `INDEX.md`, the searchable list of every app.
 
+Search from the terminal too: `node scripts/search.js "command palette"` finds matching shortcuts across every app.
+
 That's it. One file, one PR, one contributor.
 
 ## A shortcut file, in full
