@@ -1,0 +1,1 @@
+{"description":"Every keyboard shortcut, for every app, in one open structured database — one JSON file per app.","license":"MIT","name":"shortcutdb","scripts":{"index":"node scripts/build-index.js","test":"node --test"},"version":"0.1.0"}
