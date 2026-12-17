@@ -1,0 +1,47 @@
+{
+  "app": "macOS",
+  "platform": "macOS",
+  "source": "https://support.apple.com/guide/mac-help/keyboard-shortcuts-mchlgtd_kbd01/mac",
+  "shortcuts": [
+    {
+      "keys": "Cmd+Space",
+      "action": "Open Spotlight search"
+    },
+    {
+      "keys": "Cmd+Tab",
+      "action": "Switch between open apps"
+    },
+    {
+      "keys": "Cmd+Q",
+      "action": "Quit the current app"
+    },
+    {
+      "keys": "Cmd+W",
+      "action": "Close the current window or tab"
+    },
+    {
+      "keys": "Shift+Cmd+3",
+      "action": "Capture the entire screen"
+    },
+    {
+      "keys": "Shift+Cmd+4",
+      "action": "Capture a selected area of the screen"
+    },
+    {
+      "keys": "Cmd+A",
+      "action": "Select all items or text in the current window"
+    },
+    {
+      "keys": "Cmd+Z",
+      "action": "Undo the last action"
+    },
+    {
+      "keys": "Shift+Cmd+Z",
+      "action": "Redo the last action"
+    },
+    {
+      "keys": "Cmd+S",
+      "action": "Save the current document"
+    }
+  ]
+}
