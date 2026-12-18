@@ -1,0 +1,47 @@
+{
+  "app": "Slack",
+  "platform": "macOS",
+  "source": "https://slack.com/help/articles/201374536-Slack-keyboard-shortcuts",
+  "shortcuts": [
+    {
+      "keys": "Cmd+K",
+      "action": "Search Slack"
+    },
+    {
+      "keys": "Cmd+F",
+      "action": "Find messages in the current conversation"
+    },
+    {
+      "keys": "Cmd+N",
+      "action": "Write a new message"
+    },
+    {
+      "keys": "Cmd+Shift+Y",
+      "action": "Update your status"
+    },
+    {
+      "keys": "Cmd+O",
+      "action": "Upload a file in the desktop app"
+    },
+    {
+      "keys": "Cmd+Shift+J",
+      "action": "Show downloads"
+    },
+    {
+      "keys": "Cmd+Shift+N",
+      "action": "Create a canvas"
+    },
+    {
+      "keys": "Cmd+Shift+Enter",
+      "action": "Create a snippet"
+    },
+    {
+      "keys": "Cmd+Shift+U",
+      "action": "Add a link to the selection"
+    },
+    {
+      "keys": "Cmd+Shift+C",
+      "action": "Format the selection as inline code"
+    }
+  ]
+}
